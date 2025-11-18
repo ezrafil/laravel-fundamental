@@ -198,7 +198,7 @@
             </svg>
             <span class="text-xs">Kategori</span>
         </a>
-        <button id="openCart2" class="flex flex-col items-center text-gray-400 relative">
+        <button id="openCart3" class="flex flex-col items-center text-gray-400 relative">
             <svg class="w-6 h-6 mb-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                 <path d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13l-1.35 2.7A1 1 0 007 17h10a1 1 0 00.95-.68L19 13M7 13V6a5 5 0 0110 0v7"/>
             </svg>
